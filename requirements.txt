@@ -1,0 +1,6 @@
+torch
+clip-openai
+torchvision
+Pillow
+numpy
+pytest
